@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ta'limga qabul</title>
+<style>
+:root{--blue:#0752ad;--deep:#062e70;--gold:#ffc400;--ink:#102b57;--pale:#eaf3ff}
+*{box-sizing:border-box}body{margin:0;background:#f4f8ff;color:var(--ink);font-family:Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid #d9e6f7;position:sticky;top:0;z-index:5}
+.wrap{max-width:1120px;margin:auto;padding:15px 20px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:23px;color:var(--deep)}
+.logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,#0b65c8,#082f78);display:grid;place-items:center;color:white;font-size:25px}
+.navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.navlinks a{color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
+button,.btn{border:0;border-radius:30px;background:var(--blue);color:#fff;padding:12px 20px;font-weight:700;cursor:pointer}
+.gold{background:var(--gold);color:#172b4d}.outline{background:white;color:var(--blue);border:1px solid #c8dcf7}
+.hero{margin:22px auto 18px;border-radius:22px;overflow:hidden;background:radial-gradient(circle at 80% 10%,#368be2 0,#1763b9 35%,#052e76 78%);color:white;min-height:290px;display:flex;align-items:center;padding:42px;position:relative}
+.hero:after{content:"✦";position:absolute;right:8%;top:10px;font-size:180px;color:#ffffff18}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:0 0 12px}.hero h1 span{color:var(--gold)}
+.hero p{font-size:18px;max-width:560px;line-height:1.5}.hero .btn{margin-top:12px;padding:15px 25px;font-size:16px}
+section{margin:28px 0}h2{font-size:27px;color:var(--deep);margin:0 0 15px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:white;border:1px solid #d8e6f8;border-radius:18px;padding:27px;box-shadow:0 7px 22px #0b4e9910;text-align:center}
+.card .symbol{font-size:30px;color:var(--blue);background:var(--pale);width:58px;height:58px;border-radius:18px;display:grid;place-items:center;margin:0 auto 12px}
+.card h3{font-size:23px;margin:5px 0 9px}.card p{color:#536987;margin:0 0 18px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);background:#dceaff;border-radius:16px;padding:18px;gap:12px}
+.feature{text-align:center;border-right:1px solid #9bbce9;padding:5px}.feature:last-child{border:0}.feature b{display:block;margin:5px}
+.lower{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}.mission,.admin{border-radius:18px;padding:24px;background:white;border:1px solid #d8e6f8}.admin{background:var(--deep);color:white;display:flex;align-items:center;justify-content:space-between}.admin h3{margin:0 0 7px;font-size:22px}
+form{max-width:650px;background:white;padding:24px;border:1px solid #d8e6f8;border-radius:18px}
+label{display:block;font-weight:700;margin:13px 0 6px}input,select{width:100%;padding:12px;border:1px solid #bfd2e8;border-radius:9px;font:inherit}
+.note{font-size:13px;line-height:1.5;color:#657995}.success{background:#e8f8ed;padding:12px;border-radius:9px;margin-top:12px}
+footer{text-align:center;padding:28px;color:#6c7e96}
+@media(max-width:700px){.wrap{padding:13px}.navlinks{gap:10px}.hero{padding:28px 22px;min-height:250px}.cards,.lower{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.feature:nth-child(2){border-right:0}.feature:nth-child(3){border-top:1px solid #9bbce9;padding-top:12px}.feature:nth-child(4){border-top:1px solid #9bbce9;border-right:0;padding-top:12px}}
+</style></head>
+<body>
+<header><div class="wrap nav">
+<div class="brand"><div class="logo">✦</div><div>Ta’limga qabul<small style="display:block;font-size:11px;font-weight:500">Kelajagingiz uchun to‘g‘ri tanlov!</small></div></div>
+<div class="navlinks"><a href="#home">Bosh sahifa</a><a href="#institutions">Muassasalar</a><a href="#apply">Ariza topshirish</a><a href="#info">Ma’lumotlar</a><a href="#contact">Aloqa</a><button class="outline" id="lang">Русский</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero" id="home"><div><h1>Ta’limga <span>qabul</span></h1><h2 style="color:white;font-style:italic;margin:0">Bilim — muvaffaqiyat kalitidir!</h2><p>Mumtozbegim Shoxsaroyi va Victor Hugo ta’lim muassasalariga onlayn ariza topshiring.</p><a class="btn gold" href="#apply" style="display:inline-block;text-decoration:none">✎ &nbsp; Ariza topshirish →</a></div></section>
+<section id="institutions"><h2>Ta’lim muassasalarimiz</h2><div class="cards">
+<div class="card"><div class="symbol">✦</div><h3>Mumtozbegim Shoxsaroyi NTM</h3><p>Zamonaviy ta’lim, yuqori natija!</p><a class="btn" href="#apply" style="display:inline-block;text-decoration:none">Batafsil →</a></div>
+<div class="card"><div class="symbol">✧</div><h3>Victor Hugo</h3><p>Bilim va imkoniyatlar makoni!</p><a class="btn" href="#apply" style="display:inline-block;text-decoration:none">Batafsil →</a></div>
+</div></section>
+<section class="features" id="info"><div class="feature">🛡️<b>Onlayn ariza</b><small>Uy sharoitida ariza topshiring</small></div><div class="feature">◷<b>Tezkor xizmat</b><small>Ariza holatini kuzatib boring</small></div><div class="feature">♧<b>Sifatli ta’lim</b><small>Natijani oson bilib oling</small></div><div class="feature">☏<b>Qo‘llab-quvvatlash</b><small>Savollaringiz uchun yordam</small></div></section>
+<section class="lower"><div class="mission"><h2>Bizning maqsadimiz</h2><p>Har bir bolaga sifatli ta’lim berish, ularning qobiliyatini ochish va yorqin kelajak sari yo‘l ochishdir.</p></div><div class="admin"><div><h3>Admin kirish</h3><div>Boshqaruv paneliga kirish</div></div><span style="font-size:36px">➜</span></div></section>
+<section id="apply"><h2>Ariza qoldirish</h2><form id="form">
+<label for="student">O‘quvchining F.I.Sh.</label><input id="student" required>
+<label for="phone">Ota-onaning telefon raqami</label><input id="phone" type="tel" placeholder="+998 __ ___ __ __" required>
+<label for="school">Ta’lim muassasasi</label><select id="school" required><option value="">Tanlang</option><option>Mumtozbegim Shoxsaroyi NTM — Bog‘cha</option><option>Mumtozbegim Shoxsaroyi NTM — Maktab</option><option>Victor Hugo — O‘quv markazi</option></select>
+<label for="level">Sinf yoki kurs</label><input id="level" required>
+<button type="submit" style="width:100%;margin-top:18px">Ariza yuborish</button>
+<p class="note">Demo versiya: ariza faqat sahifa ochiq turgan paytda ko‘rsatiladi, doimiy saqlanmaydi. Haqiqiy arizalar uchun xavfsiz server va ma’lumotlar bazasi kerak. Hozircha haqiqiy bolalar yoki ota-onalar ma’lumotlarini kiritmang.</p><div id="msg" class="success" hidden></div>
+</form></section><section id="contact"><h2>Aloqa</h2><p>Ariza yuborilgach, mas’ul xodim ota-ona bilan telefon orqali bog‘lanadi.</p></section>
+</main><footer>© Ta’limga qabul</footer>
+<script>
+let isRu=false;document.getElementById('lang').onclick=()=>{isRu=!isRu;document.getElementById('lang').textContent=isRu?'O‘zbekcha':'Русский';alert(isRu?'Русская версия будет добавлена в следующем обновлении.':'O‘zbekcha ko‘rinish.');};
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').hidden=false;document.getElementById('msg').textContent='Demo ariza qabul qilindi. Bu ma’lumot doimiy saqlanmaydi.';e.target.reset();});
+</script></body></html>
